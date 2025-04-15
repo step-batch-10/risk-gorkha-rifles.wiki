@@ -1,0 +1,10 @@
+# API Specification
+
+| METHOD | PATH        | REQUEST                                                                 | RESPONSE                                                                                         | PURPOSE                                     |
+|--------|-------------|-------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|---------------------------------------------|
+| POST   | /login      | content-type: JSON  { username: string }                              | cookie: sessionId<br>location: /<br>303                                                          | should login the user.                      |
+| GET    | /dashboard  | credentials (**cookies**)                                               | content-type: JSON<br>{ username: string, avatar: string }                                    | should give the username & avatar.          |
+| GET    | /profile    | credentials                                                             | content-type: JSON<br>{ username: string, avatar: string, stats: { won: 127, losses: 10, terminated: 57 } } | should give the profile details and player stats. |
+| PUT    | /profile    | credentials<br>content-type: JSON<br>{ username: string, avatar: string } | OK 200                                                                                           | should update the user detail.              |
+| GET    | /leaderboard| credentials                                                             | content-type: JSON<br>{ username: string, battlesWon: 9, ... }                                | should give the leaderboard details.        |
+| POST   | /join-game  | credentials<br>content-type: JSON<br>{ noOfPlayers: 63 }              | location: /game<br>303                                                                           | should redirect user to game page.          |
