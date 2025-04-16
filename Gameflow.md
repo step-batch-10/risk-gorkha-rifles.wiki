@@ -1,1 +1,2 @@
-<img width="669" alt="Screenshot 2025-04-14 at 10 57 02 AM" src="https://github.com/user-attachments/assets/2745cc52-fd43-4242-a92b-9cfcb5e43767" />
+# GAME FLOW
+<img width="625" alt="Screenshot 2025-04-14 at 1 16 16 PM" src="https://github.com/user-attachments/assets/7ca48d21-6c92-41fd-8bb1-b203a9305ccc" />
